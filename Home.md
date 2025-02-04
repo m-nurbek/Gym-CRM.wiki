@@ -93,7 +93,3 @@ This project is licensed under the MIT License. See the [LICENSE](https://github
 ## Contact
 
 For any inquiries or support, please contact [m-nurbek](https://github.com/m-nurbek).
-
----
-
-Feel free to copy this content to the new wiki page on your GitHub repository. If you need any changes or additional information, let me know!
